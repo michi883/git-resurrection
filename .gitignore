@@ -1,0 +1,19 @@
+# Secrets — never commit real keys
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Runtime / logs
+*.log
+.server.log
+
+# Local tooling & scratch
+.claude/settings.local.json
+.shots/
+
+# OS
+.DS_Store
+Thumbs.db

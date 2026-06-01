@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Git Resurrection — should you revive that dead repo?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>⚰️ Git Resurrection</h1>
+    <p class="tagline">Which of your abandoned repos deserve a second chance — and which should stay buried.</p>
+  </header>
+
+  <main>
+    <div class="mode-row">
+      <div class="mode-toggle" role="group" aria-label="Data source">
+        <button type="button" data-mode="live" class="active">⚡ Live</button>
+        <button type="button" data-mode="mock">▶ Mock demo</button>
+      </div>
+      <span id="mode-note" class="mode-note muted"></span>
+    </div>
+
+    <form id="analyze-form" class="search">
+      <span class="at">@</span>
+      <input id="username" name="username" type="text" placeholder="github username (e.g. antirez)"
+             autocomplete="off" autocapitalize="off" spellcheck="false" />
+      <button id="go" type="submit">Exhume</button>
+    </form>
+
+    <div class="filters">
+      <label for="months">Count as abandoned after</label>
+      <input id="months" type="range" min="0" max="36" step="1" value="12" />
+      <output id="months-val" class="months-val">12 months</output>
+      <span class="filters-hint muted">lower this to include recently-paused repos</span>
+    </div>
+
+    <section id="progress" class="progress-panel" hidden>
+      <div class="progress-top">
+        <span id="activity" class="activity">Fetching repositories…</span>
+        <span id="timer" class="timer muted">0s</span>
+      </div>
+      <div class="bar"><div id="bar-fill" class="bar-fill"></div></div>
+      <div id="stage-legend" class="stage-legend"></div>
+      <div id="candidate-chips" class="chips"></div>
+    </section>
+
+    <section id="summary" class="summary" hidden>
+      <span class="tally tally-revive"><b id="n-revive">0</b> revive</span>
+      <span class="tally tally-remix"><b id="n-remix">0</b> remix</span>
+      <span class="tally tally-buried"><b id="n-buried">0</b> leave buried</span>
+    </section>
+
+    <section id="memos" class="memos"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Verdicts are grounded in live search. <strong>“Leave buried” is the most common — and most honest — answer.</strong></p>
+  </footer>
+
+  <template id="memo-template">
+    <article class="memo">
+      <button class="memo-head" type="button" aria-expanded="false">
+        <span class="badge"></span>
+        <span class="repo-name"></span>
+        <span class="thesis-inline"></span>
+        <span class="score-pill" title="Resurrection-worthiness (0–100)"></span>
+        <span class="chevron" aria-hidden="true">▾</span>
+      </button>
+      <div class="memo-body">
+        <!-- Resurrection committee: three investigation stages as a timeline -->
+        <div class="committee">
+          <ol class="committee-track">
+            <li class="cstep-head" data-stage="unicorn" tabindex="0" role="button" aria-expanded="false">
+              <span class="ch-top"><span class="ch-icon">🦄</span><span class="ch-name">Unicorn Analysis</span></span>
+              <span class="ch-take unicorn-take"></span>
+              <span class="ch-cta">View Unicorn Analysis</span>
+            </li>
+            <li class="cstep-arrow" aria-hidden="true">→</li>
+            <li class="cstep-head" data-stage="gtm" tabindex="0" role="button" aria-expanded="false">
+              <span class="ch-top"><span class="ch-icon">📈</span><span class="ch-name">GTM Plan</span></span>
+              <span class="ch-take gtm-take"></span>
+              <span class="ch-cta">View GTM Plan</span>
+            </li>
+            <li class="cstep-arrow" aria-hidden="true">→</li>
+            <li class="cstep-head cstep-vc" data-stage="vc" tabindex="0" role="button" aria-expanded="false">
+              <span class="ch-top"><span class="ch-icon">💼</span><span class="ch-name">VC Verdict</span></span>
+              <span class="ch-take vc-take"></span>
+              <span class="ch-cta">View VC Verdict</span>
+            </li>
+          </ol>
+
+          <div class="cstep-body" data-stage="unicorn">
+            <div class="score-meter">
+              <div class="sm-track"><div class="sm-fill"></div><div class="sm-threshold" title="Below 40 → leave buried"></div></div>
+              <div class="sm-label"><span class="sm-num"></span><span class="muted">/100 · resurrection score</span></div>
+            </div>
+            <div class="sub-head">Why it stalled <span class="cat-tag"></span></div>
+            <p class="why-failed"></p>
+            <div class="sub-head">Key risks</div>
+            <div class="risks"></div>
+          </div>
+
+          <div class="cstep-body" data-stage="gtm">
+            <div class="sub-head">What's changed since <span class="relevance-tag"></span></div>
+            <p class="what-changed"></p>
+            <div class="competitors-wrap">
+              <div class="sub-head">Competitors</div>
+              <div class="competitors"></div>
+            </div>
+            <div class="sub-head">Smallest credible plan</div>
+            <div class="plan-box"><p class="plan"></p></div>
+            <div class="sub-head">Market evidence <span class="cite-count muted"></span></div>
+            <div class="citations"></div>
+          </div>
+
+          <div class="cstep-body" data-stage="vc">
+            <div class="verdict-banner">
+              <div class="vb-row"><span class="vb-verdict"></span><span class="vb-conviction"></span></div>
+              <p class="vb-quote"></p>
+            </div>
+            <p class="vc-thesis"></p>
+          </div>
+        </div>
+
+        <a class="repo-link" target="_blank" rel="noopener">View repo ↗</a>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

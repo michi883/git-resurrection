@@ -1,0 +1,21 @@
+{
+  "name": "git-resurrection",
+  "version": "0.1.0",
+  "description": "Decide which abandoned GitHub projects deserve a second chance.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "analyze": "node src/cli.js",
+    "candidates": "node src/cli.js --candidates-only",
+    "serve": "node src/server.js",
+    "capture": "node scripts/capture-fixture.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^2.7.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "p-limit": "^6.1.0"
+  }
+}

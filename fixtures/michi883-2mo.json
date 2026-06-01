@@ -1,0 +1,505 @@
+{
+  "username": "michi883",
+  "abandonedAfterMonths": 2,
+  "capturedAt": "2026-06-01T16:17:56.492Z",
+  "totalRepos": 17,
+  "concurrency": 3,
+  "stages": [
+    "evidence",
+    "diagnose",
+    "market",
+    "synthesize"
+  ],
+  "candidates": [
+    {
+      "name": "snipper",
+      "url": "https://github.com/michi883/snipper",
+      "description": "Turn long content into short, shareable highlights and clips.",
+      "stars": 1,
+      "primaryLanguage": "Dart",
+      "ageMonths": 4
+    },
+    {
+      "name": "room-sense-live",
+      "url": "https://github.com/michi883/room-sense-live",
+      "description": "Live audience feedback system for testing jokes, ideas, and presentations in real time.",
+      "stars": 1,
+      "primaryLanguage": "JavaScript",
+      "ageMonths": 3
+    },
+    {
+      "name": "audience-mind-split",
+      "url": "https://github.com/michi883/audience-mind-split",
+      "description": "",
+      "stars": 0,
+      "primaryLanguage": "JavaScript",
+      "ageMonths": 3
+    },
+    {
+      "name": "decision-room",
+      "url": "https://github.com/michi883/decision-room",
+      "description": "",
+      "stars": 0,
+      "primaryLanguage": "JavaScript",
+      "ageMonths": 3
+    },
+    {
+      "name": "meaning-map",
+      "url": "https://github.com/michi883/meaning-map",
+      "description": "",
+      "stars": 0,
+      "primaryLanguage": "Python",
+      "ageMonths": 3
+    },
+    {
+      "name": "persona-fork",
+      "url": "https://github.com/michi883/persona-fork",
+      "description": "",
+      "stars": 0,
+      "primaryLanguage": "TypeScript",
+      "ageMonths": 2
+    }
+  ],
+  "memos": [
+    {
+      "repo": {
+        "name": "snipper",
+        "url": "https://github.com/michi883/snipper"
+      },
+      "thesis": "The core feature of AI video clipping has been entirely commoditized by foundation models, leaving a saturated market with no room for a generic wrapper project.",
+      "whyFailed": "The project was a short-lived hobby experiment abandoned after less than 48 hours of development as the creator quickly lost interest.",
+      "whatChanged": "Google's Gemini API now natively supports multimodal video understanding, making automated highlight extraction trivial to build and completely erasing any technical moat for new entrants.",
+      "opportunityStillRelevant": false,
+      "smallestCrediblePlan": "To reconsider building in this space, a developer would need to target an extremely narrow, underserved niche where generic tools like Opus Clip fail, rather than building a general-purpose clipper.",
+      "risks": [
+        "Extreme market saturation from massive incumbents with millions of users",
+        "Complete commoditization of the core video extraction technology",
+        "High engineering barrier to build necessary competitive features like advanced timeline editing and rendering"
+      ],
+      "verdict": "leave_buried",
+      "score": 15,
+      "unicornTake": "Trivial technical wrapper lacking a defensible moat against heavily funded incumbents.",
+      "gtmTake": "Highlight extraction was commoditized by foundation models, completely flooding the market.",
+      "competitors": [
+        "Opus Clip",
+        "Munch",
+        "Narrative",
+        "OpenShorts"
+      ],
+      "conviction": "high",
+      "verdictQuote": "The core technology became trivial, resulting in a saturated market where revival effort vastly outweighs the opportunity.",
+      "citations": [
+        {
+          "title": "opus.pro",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6GJLe142hr9VDfUQFNxSj6DnhdG9oiEPhxo9tZmoO6TSLfJWGRdjMHXmO2UDT_sBTYNPvERWUazxjznUOz8NPycJX3bGGznOfqFGowkAkQj09DmE7OjE505lEb9k="
+        },
+        {
+          "title": "googleblog.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPReVTlo-slj0GDHuAc_X4tqz_LmROn3I2MpopYVb0Zu_K1aO_P_N-J3qbMW2ivI7Qei75Z9n5UqtwnPE03wEL3aVEp5tqa3xa-a0--XWnWbfVG_kVDriUp_qDwgkCUnDr8_CmLUtWRoSktM5PMdOHm8amaCKf45XW1ia6AUpEhltgI8pU9tQJXp8IAbZu4Vcq-hkuWOB75rG57RXBGZu_4An5hUXu6q3IrMuQ6PCto33pNLjy"
+        },
+        {
+          "title": "tracxn.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIx2zB-5kANshavhlpqZees_Kc2U_1IZV0vm3q9tJA-5nYyJlo2hjudNV_Q9sxmyOauLVuFkAmKuP7F-drfkN-nLcf-twZTuyNJfrq-owQdyHRitAg-E9w2BXpXYg1Lz3jjMlKwd-llDqjEVH8VpZsp3qh-s78uHvE6Ccc7K-vfJIaecXHg7IQ6Sc6GQGWvFzbawc9yumIcqspJywi0OglOX0VtZuEa3ClGnhyPU5nA1Y6P_o="
+        },
+        {
+          "title": "ycombinator.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp9LUiPNtPuIT2yFXH2Vqttqszpn5SiuMkFn3vRqSGQ-K02TPMy80uqBs43BZ4FrHq21vqsnttdvd2JNPMMGLH11xB5kX61x8fAO7hzF_GFdTI2v5wWAUArq1wgEvpAMdTUZ8SzLiEF4fp"
+        },
+        {
+          "title": "reddit.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEj8hbrdkgmEjGiNSYzOFhBurmf6vjBK82kUrGJDLfFSL9eBXfAJ34PCDU6_hcSbliQ8A-RciLG1Yh0IWUz_OPkPYAM0gI_v5R-NB00p9NtqMFIeL3Xxy14FucV6jz_5TAmR6mFfMWIdYdM8I1rWkq17Y8wmVuT0Cs_KlUIavUf9PcUEUUQ-W4hfaLiYvCjhntSAnj1uUweGUgh9Q=="
+        },
+        {
+          "title": "google.dev",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnUE6qthgIPKY-SDfZ6ngeQnxfJ1LQdao7OZxHunNbVTJ9tqHbtgsuT9vCdsSc49SWjeC6HcgjdDzxZYuB4L8aP3jhnVlvZQosfp7b9-vK8E7D9BXUZD_tSPPaBZPnf86q5Lka2RU6qL_6YCovSxI="
+        },
+        {
+          "title": "apidog.io",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQCx1sds-WAY5yKhUHo6zLjiUreB-GaaMLDaU7o2nd1pB6coQqgzTy05GbgzFwbp-78TVs9yc-HUBzU9fEwLwgKlZqpf62hmVMwRfGzZQNsI8IlFBkvjpxYoEVnec="
+        }
+      ],
+      "stall": {
+        "reason": "The project was abandoned after less than 48 hours of total development time, indicating it was a short-lived hobby experiment or hackathon project that the author quickly lost interest in.",
+        "category": "lost_interest"
+      }
+    },
+    {
+      "repo": {
+        "name": "audience-mind-split",
+        "url": "https://github.com/michi883/audience-mind-split"
+      },
+      "thesis": "Although multi-persona AI voice technology has become trivial to implement, this specific concept has already been fully realized by other developers, making resurrection redundant.",
+      "whyFailed": "The author abandoned the repository within seven minutes of creating it, indicating an instant loss of interest.",
+      "whatChanged": "Low-latency, multi-agent voice orchestration is now available out-of-the-box via APIs like NVIDIA PersonaPlex [5], but competitors have already saturated this exact niche.",
+      "opportunityStillRelevant": false,
+      "smallestCrediblePlan": "To justify revival, the developer would need to pivot to a highly specialized, unaddressed vertical for multi-agent voice feedback rather than general comedy or debate simulation.",
+      "risks": [
+        "Highly saturated market with identical existing projects",
+        "Zero defensibility since the underlying APIs are now commoditized",
+        "Original author's proven lack of conviction in the idea"
+      ],
+      "verdict": "leave_buried",
+      "score": 25,
+      "unicornTake": "Conceptually validated but practically redundant due to existing exact competitors.",
+      "gtmTake": "Multi-agent voice APIs made this trivial, causing immediate market saturation.",
+      "competitors": [
+        "Stand-Up Simulator",
+        "Michi Yamamoto's project",
+        "Wagner"
+      ],
+      "conviction": "high",
+      "verdictQuote": "The technology caught up, but so did the competition; the original concept is now completely redundant.",
+      "citations": [
+        {
+          "title": "reddit.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8absqGYPSRIbQSf2viMEQmuxoWgXeWlDc-lrgOhfkUJMVxIJztbajDt43nccycOnZtcTxWCZSCCnSaAP-oD9HHQEVBGd3gtAQPh9XofjcluwoMKKWCO5IhQsV3WjDfdbihvZ_QBNZnrPeP95B4sKati6D64m81Wh2W6who6ivNJPaymEUmwaLHFLMLe7HuNHGd-G3a9BqoXaliIzrbZ4="
+        },
+        {
+          "title": "medium.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoUV1hMiuHcaNiBewBNewCBeR1tKL-oTjfnK69W1VFUnS5azBKak9yoQCzHbD_85G6qzgARC55d6nuC-HvyPu7Ehb5kIQbUKHP6IHVDH8Oeve2O2wScFphE_a4VE7oG7J7zLMFj5nxSoyUwaY6GYSkUqbKNEVxmxFxfgsQYPnlllzboZMZeYgdM1xPOuX1PI74eCgJKDHKdGsokVk="
+        },
+        {
+          "title": "youtube.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaThhOr_I31DsyPW-62dBCVsyyOGf_meQIoJgq0K1GmzK1ql8eQb22gApr2ZDMakDMmCzfXxNbEFnw7KlCH6pVEBzslQ_jEAVjnkBGo6eSw5T7ClWALYIrj5qSbGnLTsA="
+        },
+        {
+          "title": "github.io",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFxNCZ-WwqDXJfQaQks23Wj8bfXTrPk4V_lfQPlhntLhtiOeJG4JnLYK2RDb8D2Equd0RqywI-0IimTnZA_lCWsBu0Ir6OewRVjG0L_cY_ScGOd8QG4ZrcK2_Kq6ZV4MYVkszAfNNif8fdm9dWYFRr8BlcH9Cao2Uz"
+        },
+        {
+          "title": "nvidia.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB-TA_a-t1VsH4qOzZZKzPvZtStQYLh6sgj7DCCHpYLfkC_S0mRKyavoZdFJdePyS_T0r1d8NzfCDblRArgHwaCneO-0Fhl47fsaTYSvRk1yFGtoYVn9wVipIhbNBLXL0qe6skmoeo"
+        },
+        {
+          "title": "cerebralvalley.ai",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXmkRSP4G5lCm5-x5lMYRPiGisY34BqWBJRZlQkky9_XPvIPDV-LkE06BZyOxMA0Xp04WtXj72fBmL65oBqUW15aWep6oUeqEf348LaN1niECCC3VjFNwN_6IhinpDBhGbaugGc_lIVrbdccUUdgE0POtEYgcA3Na-1Q=="
+        },
+        {
+          "title": "github.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4edyRBTRgjnrJqwECHWPyCCHwezZuaGCqyRQH7rFVaO0eRH3JjHQdhouIA9qewFLr-cy6i_rS-sKetLtfmKDYJaLCTTvuhyeT_h-jhxZOBZLj1j7D7VkXeQznYYyINEjaLSrXeg=="
+        }
+      ],
+      "stall": {
+        "reason": "The repository was abandoned within seven minutes of its creation, indicating the author uploaded a conceptual README and scaffolding before instantly losing interest or moving on.",
+        "category": "lost_interest"
+      }
+    },
+    {
+      "repo": {
+        "name": "room-sense-live",
+        "url": "https://github.com/michi883/room-sense-live"
+      },
+      "thesis": "With real-time AI audio infrastructure now commoditized by the Gemini Live API, room-sense-live can easily transition from an abandoned hackathon toy into a functional, production-ready synthetic audience platform.",
+      "whyFailed": "The project was a brief afternoon hackathon experiment abandoned because building low-latency, multi-agent audio pipelines from scratch was too complex.",
+      "whatChanged": "The release of native real-time audio APIs with affective dialog and barge-in capabilities, such as Gemini Live, completely removed the engineering barriers to building interactive synthetic voices.",
+      "opportunityStillRelevant": true,
+      "smallestCrediblePlan": "Spin up a Next.js application using the LiveKit SDK connected to the Gemini Live API, creating a single audience persona that listens to a microphone feed and reacts instantly.",
+      "risks": [
+        "Direct competition from well-funded communication platforms like Yoodli",
+        "Niche saturation from established indie products like Stand-Up Simulator",
+        "High continuous API costs for bi-directional audio streaming"
+      ],
+      "verdict": "revive",
+      "score": 82,
+      "unicornTake": "Great concept historically bottlenecked by missing real-time audio infrastructure.",
+      "gtmTake": "Real-time AI voice APIs unlocked synthetic focus groups as a viable category.",
+      "competitors": [
+        "Yoodli",
+        "Stand-Up Simulator",
+        "Rally"
+      ],
+      "conviction": "high",
+      "verdictQuote": "Two years ago this required a custom multi-agent audio stack; today it requires a single connection to the Gemini Live API.",
+      "citations": [
+        {
+          "title": "youtube.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaovaxLSUwlZB4122AECvjKtH5ERjCvI0-wyvRTF4PqDf-7bTpDjxhlAi_fyUlKbmVhPlo2_sg_My3_2kV74HnqBFlgdAOGzpPNsHwMnctFwnUqD3AjftxuhUPFvO0V-Hi"
+        },
+        {
+          "title": "google.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8OUo6OdMiPYWlnSLlyvq2qD5ILiI3VIyUgDGRM1DrLHp2IUf9_YBm3SmWvRTAZBFuCUFXfc8KyRcBYDm6UXQD-teOBXFMyhIItZ_14pCa6mkxz-XvRqB_3tO6cozedDarUAuzdLiQesCTSOWaD4920XnXf5lyYgGAa3w0uMc4heOph-g="
+        },
+        {
+          "title": "youtube.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-NQmHwRHieWfa7bnOWIvvtHmJkoZrGeTW0yiIW_9rnel8eoWlOSxWn895sR0Yb8WEbkKCniG7U_UyhPPHKYL_YCF7LDqaFxVYn5N-I4yphdE2afViP8NIdxvIeOjywlh1"
+        },
+        {
+          "title": "google.dev",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPVlMa2bz1a46I48l2hcO5mO4DrMrF3Pk78LJVPEc5Vh5uzRPRTolIv6gs-M8BCec-KQLEk7UbHkRiwMM2QAlpAxD21G8fXaCChrV4-BPKuIV_AsgNWAZioe1aulYSow9wFKK9"
+        },
+        {
+          "title": "yoodli.ai",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhgoOSdzbZjq7EDfPBjdUzfMztVXNsjdDdjEuQd3dGIsHsOCaWtTnuw8GTRItiWsGG-B8QSVD7UedgEWR1BOiPq2_lpp8Cyl60OpnH-bz9shrN9IC9nxlrdk0eXaOTSO9z678G8M3froW-hn1QSGO1FUwRcibs_SNa0WRxQLmXQ_xOmP6iknUKiPE1PojMY3f87jk-APyz8PAK"
+        },
+        {
+          "title": "cryptorank.io",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6hoogYR3R151yZ3EOl36tw7KzSYPyqdL9ncsY3W0U6i2YnaFfNGPKocoMNQdvOgR8zw8fkGD1JnudKTtEc5TOWT9szdlNXXDC7boGIvew3kdN-AQUCnj7AVZNqRr_5AWAhhzfggo4tPom32_SoBnH3SXDmXvjwX3MRHC_vjevObsFmhFnAA=="
+        },
+        {
+          "title": "geekwire.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMZb3kwTmgl-m3saXeZJkVI04679LlZVsWp26YwOAskr_b9RHr8bKWqciY3YAjkafB25ftLnT3VSUT1MMTVhijwXoF5RaJS7l4V_PBTO4M47nsV33i9SHA5T6GZbjsNqSaXpFyEDsWmgooaUhmhG5EdqHwD2TRu4zb5MsbyKTSnItTpw6GXs97kot6Aah62sr0pFRjzw=="
+        },
+        {
+          "title": "reddit.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmBkBzzDgGNUYPsekmkH7_eaZlxnYPjg37dkhci8BDowj-tQiqewVzqDmUbuoUJLC39fI22Ov427RpHT_O4VF6SpMM6tSqSmo94bUZcGrceUOU2U_LRxbij1zXK8kIfniop91uqPzsd6kefl3FlxhD3LCowSo6Fj8vG1Rxwmr-t2I4U_gke08ZI50jSB3AxsPzSCm2SnqwcSBGev7CpCHy"
+        },
+        {
+          "title": "youtube.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuQeo9YgTSbO07g51E5_HFimV2zFpMwGYmBn7VYSTCWFZUNJtP69q5t7JD3vnJ8iDQyVSSebuMegFILjFOtor1PFWRGNIGLOTgXvPOPHfMvrQ8XtxcrFC1FZ5Qw4zDZwnS"
+        },
+        {
+          "title": "askrally.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmIVaL4akCM6IpYYSdJ33RIyEHPFDruFcMcsRPeZBXmo92jJclbqR8SMn61-F_khPfzMJruVNkT1csu8KSIbEw2MIuwg9FSCgWUZI="
+        },
+        {
+          "title": "github.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3cYhhc9LTSejCaPo3r7-gC-YtvkqJ1KY_sRu5t0xJ8h1PcmdbU0ZOzb9XOKU_EFCTfNSYptERU8l-qhlvO-tm6e2MNtii20xVKiBRli-qRqgFWbGCr_np2NPi3TtTYx4927ZNO8xtqaeCjAyl-vs="
+        }
+      ],
+      "stall": {
+        "reason": "The project was a brief afternoon experiment or hackathon prototype that was developed and abandoned within less than four hours on the same day it was created.",
+        "category": "lost_interest"
+      }
+    },
+    {
+      "repo": {
+        "name": "decision-room",
+        "url": "https://github.com/michi883/decision-room"
+      },
+      "thesis": "Despite technological advancements making multi-agent voice simulators trivial to build, the market is completely saturated with polished, venture-backed competitors, rendering this prototype redundant.",
+      "whyFailed": "The project was merely a quick hobby prototype that the author uploaded and immediately abandoned within a 17-minute window.",
+      "whatChanged": "Technological barriers vanished with native multi-agent frameworks and low-latency voice APIs like OpenAI's Realtime API, but the market was simultaneously conquered by commercial solutions.",
+      "opportunityStillRelevant": false,
+      "smallestCrediblePlan": "To change this verdict, a fundamentally new, unsolved use case for multi-agent voice interaction must emerge that isn't already dominated by existing interview or pitch simulators.",
+      "risks": [
+        "Extreme market saturation by well-funded, polished competitors.",
+        "Zero differentiation from existing commercial platforms.",
+        "The original author showed no sustained interest in the problem space."
+      ],
+      "verdict": "leave_buried",
+      "score": 15,
+      "unicornTake": "An abandoned prototype in a now-solved, highly saturated product category.",
+      "gtmTake": "Voice tooling became trivial, but commercial platforms already captured the entire market.",
+      "competitors": [
+        "OfferGenie",
+        "Chakra",
+        "FindSkill.ai",
+        "PitchBob",
+        "Storydoc"
+      ],
+      "conviction": "high",
+      "verdictQuote": "The technology to build this became universally accessible, but the opportunity was entirely consumed by incumbents.",
+      "citations": [
+        {
+          "title": "offergenie.ai",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVJooGJLEuPezC2FN88K1CirXBb1xvd1lBX25SwsIWPxtEp0ucNVC029T2bqGmgyCtABnBrQghtJR4e_LfuF-IZFqyBGEqtyxDg9Kzz9zCnjtO2H20VXmLD-d3i-U="
+        },
+        {
+          "title": "youtube.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAQ8aatgkqqg0ciyobb1C2SPXXeIHLo6_hpLB7hPb9jNVcNW0VGkx-RqG63IzDIxXHhfbb6i388pPfWl63WwOKbv1_4ToWbfilJ_PFjzXFds8fxQia4uZoFOkMY39ZPnYA"
+        },
+        {
+          "title": "findskill.ai",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPUD8heRAhsEsjula270TLH-BYEj-7ZzDmMTfT-Q0l50YRhdUwvU_sULQ2WcN7UKdvgRwLl-c_gHrBiZtF1zIuZTopjYw9w70NyO-fzVQGzMb9MP74c4A7ldKQ21sTP8T7EQxCKALGgGQUduNVPTXIC0RKpXxicp4="
+        },
+        {
+          "title": "github.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECHrAADhhtbtIdNvRoaIavVIWjJXKRlnSTofYkBlOFSTJeZlR3sgr5YwrTOx6mYEbuSPDm2WLYNA9eqBnTVNF4ernZK6KOplUDR4nUfAUcpHzLAGfxioDV__pAGgG_Nni_r6Rx1Q=="
+        },
+        {
+          "title": "getmaxim.ai",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2qTtFgwrpxOlTgBcXEMAIUUt98fZVHd3yEErLqXvXLx6_GGbPmZSzdRSrjN8au-GIXD6_gq8tygethKeTxMUKeV4dLqXc3ZkzT1mxJtW4_AmwjKIqqiuGcGYAQzrDIU2MWlVAQgtDG3448VwaMruYvV6wgSIsCn3r6W3S2f8ZytnJvBd6pcvCuKmtAnS1m997jXKrSn_6bnQb41OahBUnuPSamGOP7MydTQ3SbgBzja1n"
+        },
+        {
+          "title": "pitchbob.io",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIkra5k54IIEPyeOJX9BXDl1-uzHKd58RSSKKHLL5C_nak7lia2xmq6RO9mI908Gg6mOM86t5sRshL6ZrmY_Ax8HMHHEshxFXcYTdM_ag9kfqq-ZCAHHoGIQg6igSBclhS800-AWtp-5o="
+        },
+        {
+          "title": "storydoc.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXVHu39Du1kDjXeDXkp_mxWg14tz30LB3N71sl0zbE8G7gZRiQd9cIOHB15VsluHBWht4vWI332Mu5xGFSZL-uyfT2ImEuVlgy4ZQSpxJLPfqRXB_pJBeFTKEoHg8DURZF"
+        },
+        {
+          "title": "amazon.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELTInbB2dI0pgojQu9knSiZthAxUVW_jwKVvOq3tA6XMCVKblL6h7WnsCoSYjxAi1r6WNVf4QY15MKJopr_GI29-WYC21h67oiczI3ZV7obPRECxoGmnOpOXt53B2ILMbUScWXp8aZkDBeeVNsat1eu7gle1mQeoR-FiP6TcSXqME1CzSdV5jkCw5L7wUKG5OXHjZVkzFqQqLU9g=="
+        },
+        {
+          "title": "amazon.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMK6sslMb2zq_RlvgnIfnKiz4CO19kHIXZvw385p2EqLNTkJvwMhEvqq-5NbakOYeVn31MwxfRzMuzZdql17eOcRgkEvQ5--fU8TQcBecPMgaPXZ5mJimkCwT6f1a6v9IQ7FQmKwqLk9CiFi_B5IMAiFu_zN4aBZhmxASvJDnaJ1BbtCmaeGWBC_o_YK7v-x7hNinlP7kB0c8s3YPhG_v_aCagIw=="
+        },
+        {
+          "title": "openai.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLK7RSuvSGEIYDApVnG65p6rosZzPIaPUwA4gB7KQZcOyVhz8fzSUGMLcjr-7oPNJQhjEKvcqYXUVW8B8UbOP3joZo-IBlEjAkYMzHI_9WiYAnIr1vSL0WTl3Wqj6s0Q8yMvJ48gYexd9foHg="
+        },
+        {
+          "title": "ijraset.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKAXJVRcQUgmCbFuY4bA5h3DbuHFyHNb0PPJoN4xiZfNLx8nphu1BYqtr1E7kpE0Xq12XJuoAuLZeBStQXv-U65zB_IWugc0uHZJeoU4PfG1Lob9VWLaUCdnjkc2r5DxnBTwqqW7ZG0GIsoRKOxmw80j51wcfxX0RzHnd9he2ie8rHHw-MGlN_LZz85tciArbDL8PA9V9ZUGT8mhrcDdvx67GJGw=="
+        },
+        {
+          "title": "openai.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjvq48vWvHBmw2mjFQMdDk6aj8h_QBlE9tH_X9tSJTOWrVH-D5FkVFDVr9FmNWzVYM7LZE8mFi16jVO01Y0TMGf9ZS3j7hHTsMUOsNW9-1pVM8nLJQm5n3fuFT-DUopup7GVF237yejXGiAOCLEcnP327SXFd3RvHKaqjihIHfjnhGHkJ__okPtK8OxX-ztlOsr-GQGe87vo4OfHkZeriZX6hPjSbDH1EO6X8ec0U="
+        }
+      ],
+      "stall": {
+        "reason": "The repository was created and last updated within a single 17-minute window on March 11, 2026, indicating a quick upload of a prototype or hobby project that the author immediately abandoned.",
+        "category": "lost_interest"
+      }
+    },
+    {
+      "repo": {
+        "name": "meaning-map",
+        "url": "https://github.com/michi883/meaning-map"
+      },
+      "thesis": "The synthetic persona market has matured into a heavily funded enterprise category demanding proprietary data, making this basic hackathon proof-of-concept entirely redundant.",
+      "whyFailed": "The project was a short-lived hackathon submission designed specifically to showcase DigitalOcean's Gradient AI capabilities and was naturally archived once finished.",
+      "whatChanged": "While building agent architectures is vastly easier today with DigitalOcean's Gradient ADK, the commercial space is now saturated with VC-backed startups using statistically validated datasets.",
+      "opportunityStillRelevant": false,
+      "smallestCrediblePlan": "To warrant revival, the project would need to pivot away from generic personas and secure a highly specialized, proprietary behavioral dataset that current heavily funded incumbents lack.",
+      "risks": [
+        "Fierce competition from highly funded enterprise simulators like Electric Twin and Artificial Societies.",
+        "Generic LLM prompt-wrapper personas are easily commoditized and lack statistical accuracy.",
+        "No access to the proprietary, real-world survey datasets required to compete in the current market."
+      ],
+      "verdict": "leave_buried",
+      "score": 15,
+      "unicornTake": "Successfully served its demonstration purpose; lacks the proprietary data for commercialization.",
+      "gtmTake": "The synthetic audience market is now saturated by heavily funded, enterprise-grade platforms.",
+      "competitors": [
+        "Electric Twin",
+        "Artificial Societies",
+        "Blok",
+        "Minds"
+      ],
+      "conviction": "high",
+      "verdictQuote": "The market has rapidly matured beyond generic LLM wrappers, rendering this demonstration project redundant.",
+      "citations": [
+        {
+          "title": "getminds.ai",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG41QheNTFAdtUekmQxU1-PnRXZp0x9hyDQdfAR71LyHB__9qd2S_jBWGDWdBKx5cJHliPCRvckxm42CO4PEhhayj8LTMfmPR3t5QMU0eBHwRxERGeGuRHc9ZpFUQfYVhF0cMX26xua8cPJyuMBnvm_MHI="
+        },
+        {
+          "title": "venturebeat.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxR67weJOrX2NwJzBvELYtl7RqAtZZ8uAGiU7SpAdZIo_0CoeJuYWjdPdanryQOU78QiBhKUL227PgGLZ1wO-xj2hZPFkdUOHE0jrH4vzJaCdLZA0ywbbvewh_iJaikR7RmcvYFlZj8GGCH7nuEa068Yg17cMe_w4kN9SJM-uL7FRvCIghiLO_CeySl8EZYPsihUTf9FfX0YHNGY_9huKR7UFekPHh-ngQhVk="
+        },
+        {
+          "title": "uktech.news",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnHLtRICFtTFqSq5gwPSdCutRzAIaVDHP7QFl8ReybOJJX5XVIA0mo3dfuAaYTIqyPCOYS29TEm9zQdHVOWN1twCMSoBiR93hn3x2DmDMpHir-O09cvSJGTtNkEjFeQnPasXtdmHeqYIJvF6FEgAEYiSwC5HaDDh9nduunCdE3i_csB_YXIo13KZ-qjSV0KsAFEMLpPB594IxEZBneNd7Fggo="
+        },
+        {
+          "title": "businessinsider.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyAl3PV9yT-rXkCv5vPfO5GTrXyaHgq7jqexNGNzxiW_opRtRRxzOUqTUMTg6XuKjb8WMVJvfGJU9ujaU8l7Il5BrZwf4n-aGaEDyYjneC_hGkLhJs3oOo_pG5UyoLFjJ7YmDBrUbLNLrrFZ3DL_CQLQiPT9hTViD-7WtbNyVVdK67zpLolFoYaMXuwkTEAOhEfA8OSg=="
+        },
+        {
+          "title": "eu-startups.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpo2jaYo79lX-kjh3l7WY3GKW8yI6EarQXl1N3LYqUz5IIl-rC_fGacituSoI8DedTOmuj-Kx4FA1KCT_nfhx6zeprAnShAVmlTchVrkQRBggh_UXuUtNblfPszZEvU1bBuM-zXWj8vuIIMi2YkxvSC8mz8zmv9cFSPgrLW9DxwLFDdO-Gc-e0MIGOUT1ZFsY3ebB70636VOT7Mx42riPUzSXa_CLPDl1owEDhB8fonh31H20cOuJ0cCq_"
+        },
+        {
+          "title": "medium.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFhsYDMcClGlPoyV_3pRpZj-1Q3wwQsCSfP3bCqexD64I2Hiwz2SOQw0PA5Yiolzaqzt-EXgxwl4SropIA2aBv_Wvy2L4beF3Kq81D3iAi1KDBq9BcNf-juVg-bvNmx7jv0fiLPOrabH88itghtGxg53lBZdU75fVT8xn-glr-WI6JIA_JtqWFrzlWbNWL12P698F-nNBTPQIb9K2nMlD53-XWct0VyPPxafFw3apNJDFzFIDtZer8WFVbVkOZow=="
+        },
+        {
+          "title": "bain.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFagH7FGEYEPt-SethjZ9E7a73YBlpbpIwzBswUnSUdoDTJJ_ezq00J5LM2DA1KXGk-ZoHy9H6Ep0s5c-79UL8rgTI6jcgZDEX-wEqSckcpaYsF_lCMhPQ6eEyZ_sFO_zTfHap_xSB_Q5SHJG8tsY8CSqFpCEkUAFrepg=="
+        },
+        {
+          "title": "digitalocean.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvZSJK_g_-1YtsVMHoMZkobm13hxnDjHbVdX518JBmP7Kmw74X8ldzu5ULxgpJurH6gAGGu9R4FuqWZQKB7A1AaQn8erDGBu07V2Ad2YJJxVCDMFZkGDJKRtXt7X-KBU0OYXaHr1COMvBpYT8="
+        },
+        {
+          "title": "youtube.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHURMo784_lvO6FZ4mmjkveZj26ERZgdzG7WHgOIfUFsFCjt6WC10UZ967UvHLLJcRRUAAOQcf4SLxRUm6Cj5qowcZipKV-X4pFdH4UM4gFYMOQMWabGEin4bpfTpxWwC4="
+        },
+        {
+          "title": "youtube.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6UqQ-sZcAbsq5lTU6v8sykQIG145HS_VK8uwQiKnbOiYkix-r4T5ZEfvEZ7AH3wqJtZMQjIsHNcAwJrKia0S_TeMb04_kUFDpGhXwljRNjv7i6HGJ_bKoJ1_s8T95iF28KCOs3oc="
+        },
+        {
+          "title": "digitalocean.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIFqSBlU4AQ9Dp5hFvPu86M7Vleudb5z03VqyvGcYVF2wybqmoff2sC5LP9mwFrspcy9Qocyc2QV-HRXznv_HANfl-nle3YCw_gBo0UdqiPtkPtPzoz7-hHThVCwpxhMyR_oybO71kPsmDGFMr3hW_"
+        },
+        {
+          "title": "altair-media.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf-U5neoNx2onYYhZI4JyalUGHc2gAwYSKkZ2vZX6B-WaBAvSkR9MOj7essSahrTWfipsvnFi7-KAUxMWfX0Ro9peLYAouQKrjs03QIrRCocWzJCTcHb338-7OvdEeNr4Ukc22XlAyJZkmxHB5KiMvJNUOr6xIdd4wGnobXQ4P42HKxiY_BISdOJw5G8uqGIIFrDOAJoU3k2NMuJo="
+        }
+      ],
+      "stall": {
+        "reason": "The project was a short-lived hackathon submission or proof-of-concept designed specifically to showcase DigitalOcean's Gradient AI platform capabilities, and was archived once completed.",
+        "category": "finished_purpose"
+      }
+    },
+    {
+      "repo": {
+        "name": "persona-fork",
+        "url": "https://github.com/michi883/persona-fork"
+      },
+      "thesis": "This 8-hour hackathon prototype for synthetic user testing is now fully eclipsed by a crowded market of polished, venture-backed audience simulators.",
+      "whyFailed": "The project was a rapid proof-of-concept built in a single 8-hour window and abandoned immediately after the initial GitHub push.",
+      "whatChanged": "The underlying real-time voice technology became highly commoditized, and the market for synthetic focus groups was flooded by enterprise-grade incumbents.",
+      "opportunityStillRelevant": false,
+      "smallestCrediblePlan": "To warrant a revival, this would need to pivot into an incredibly specialized, unserved niche like testing hyper-local dialects for offline edge deployments.",
+      "risks": [
+        "Overwhelming market saturation from enterprise-grade synthetic research tools",
+        "Complete lack of technical moat due to commoditized voice APIs",
+        "High cost of calibrating AI models to compete with funded platforms"
+      ],
+      "verdict": "leave_buried",
+      "score": 15,
+      "unicornTake": "Trivial hackathon wrapper with zero technical moat in a saturated space.",
+      "gtmTake": "Voice tooling commoditized while synthetic research platforms rapidly saturated the enterprise market.",
+      "competitors": [
+        "Ask Rally",
+        "Synthetic Users",
+        "Adobe",
+        "Writer",
+        "Evidenza"
+      ],
+      "conviction": "high",
+      "verdictQuote": "The revival effort outweighs the opportunity for a weekend wrapper in a solved space.",
+      "citations": [
+        {
+          "title": "askrally.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERr3IVr1VhYg6EdNFSv3tNd8qBUVZMo9gjlc0rZhqWTKK6EbtyGODsG6UDtjtG-CZHm6S_Go9Wh5aFDE8YfmebOEYcaK41_ybeDdQ="
+        },
+        {
+          "title": "getminds.ai",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCZFvccVruD5m2E0uGjoCQ9bKyy0H6PdvWYuCE6s5GQMKKh_dlc_yxMvF6_vEZeeTLLJoIZs9ymZR1ilhA4ndjoEmrccZsQ2NZQhTXkoR-I-PJWkw6L194kYvXrlrkNGWIxYerATLbqNZxvUt0VzWJbWsa"
+        },
+        {
+          "title": "syntheticusers.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHRTj45k9dOldYfq1BnXxDsrM4J71ER5WinnP_LdFvJ859eZcrz9FsP6AnV7WKzH5U1T3oXFxovCb2lJdV0eZNwL_fOFRavWCtZswYlLEl9YFuQ0qA"
+        },
+        {
+          "title": "aicerts.ai",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMzQJPrLb6IIKtU4bgx6WVDuYVK1bbtuC1CNpv_e2jvIbdQkeQ16k1fU5A8N518V8Lywy_oF7Ad_5V2DOuJp0vwPaZ-V54zbbe5OsH62kWS2a8la8nP8yboZnGTM0Hhl8r0DSWDfKPUb8raq-ddoK-ZTc3mvcBwCBmdw0g0RqWUJ_dgEalTg3h-g=="
+        },
+        {
+          "title": "writer.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6YOkgYMeVktidEzMPZvJnWlEOAeS08BL_3alm0eC_D2fVMdidk2f33kfGehpjFFrpgrjrzKzjdPCllZz3D2k791i-a8kaeNY3kLNnHKnzw13LamI5x8LrJDh2nfgunvA2k5hQ0g=="
+        },
+        {
+          "title": "digitalwithdeep.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4IW2ui7ZNS05NFQmhLx2vV-915mFKRGiSnbpEpalg9JPyCrDdeE9ePtqVqZPf50sergPKT9Az8r5s-judA2SdXqYnvRUMUNpnsT64pyxvIJIcguNwYlPqv5j45GeDiwdeumsI6L7o5mf8Jxpw2XZ9SN6-2g_XmNn5julvu9PS53zStLCfXfQz5pEHfsmXSVksv_tgl0HvJcKfIdjXMIIdd8KG_uL6aA=="
+        },
+        {
+          "title": "github.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeQIApJ1YOS9dU2OXCvmZgykLEDdBOPk6qE5aGk7rav8nz_JAhsCVGHD6kye0hj-2Fwj7tHdF_l3LM0Czec6r_qtIdVIrubSx7T26oO27TxZsFAW3k2N8ZNgb2oAsMzn8rDtgJRyPinq5Ftg=="
+        },
+        {
+          "title": "dev.to",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7JwGrg0pxN3FZetvyES_3bXnrHFg27M3snMI5fay9Iq47I1paeLGNhLbA1uW4vXUADglgQsrILbOHZoxTBAORwWxny2jDXadsklaxCaqcRZ90hZm-GbA_CYFE24Tqls0y1NjbLL2TfgmrgarLyYGDCIg6mQO-cL9aH49kEfogKxvk6-Qu2O34st8="
+        },
+        {
+          "title": "youtube.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDqTVwMVK20QfhvfwMLsQvI5KqIF0YHsxH5ZteyscwRqXDrs3rMgEXM8zoX3_uOvJSYcU7MXTRIUhDa3E5Eo1xG0ePeoylbiZgPo1LkQHOJxdBYaB_qJrBjDWCYu7LOO9B"
+        },
+        {
+          "title": "nvidia.com",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxNZREDbJ7z6Zc_glpUzvuBK1Hqiqx2KV2BpBuoE8YGYGQD-PGJk1PnEdE0s_hCdjp0kim62aeeMO3-nasnibHZGPYb8G-tGtzqF9K6I6WvNSoMn6ZshMiBCrF_NN2mYHTE1JXGlElyw=="
+        }
+      ],
+      "stall": {
+        "reason": "The project was a rapid proof-of-concept or hackathon entry completed entirely within a single 8-hour window on March 21, 2026, and abandoned immediately after the initial implementation was pushed to GitHub.",
+        "category": "lost_interest"
+      }
+    }
+  ]
+}
